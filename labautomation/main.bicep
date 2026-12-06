@@ -48,11 +48,10 @@ param embeddingModel modelDeployment = {
 @maxValue(4096)
 param embeddingDimensions int = 1536
 
-@description('Browser origins allowed by Cosmos DB. CORS is not an authorization boundary.')
+@description('Browser origins allowed by Cosmos DB. CORS is not an authorization boundary. Cosmos DB has no subdomain wildcards, so * is used to cover localhost and every GitHub Codespaces URL; access is Entra only.')
 @minLength(1)
 param corsOrigins string[] = [
-  'http://localhost:5500'
-  'http://127.0.0.1:5500'
+  '*'
 ]
 
 @description('Additional resource tags.')

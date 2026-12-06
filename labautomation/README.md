@@ -61,7 +61,7 @@ Account names are `cosmosdb-<unique>-<number>` and `foundry-<unique>-<number>`. 
 - Dedicated accounts isolate data, not quota. Clients must handle `429`.
 - Keeps participants limited to the data-plane roles from `main.bicep`: after a successful deployment `deploy-lab.ps1` removes the Reader (subscription) and Owner (resource group) assignments that the platform granted. A failed removal only logs a warning, so check the role assignments after rollout.
 - `deploy-lab.ps1` does not pass `-RgOwnerEntraObjectIds` to `Invoke-MhhDeploymentWithRegionFallback`.
-- Cosmos CORS defaults to Live Server origins (`http://localhost:5500`, `http://127.0.0.1:5500`); extend `corsOrigins` in `main.bicep` if needed.
+- Cosmos CORS defaults to `*`, because Cosmos DB has no subdomain wildcards and every GitHub Codespace has its own origin (`https://<codespace>-5500.app.github.dev`) next to `http://localhost:5500`. This is acceptable because access is Entra only (keys disabled). Restrict `corsOrigins` in `main.bicep` if you only run locally.
 - Foundry soft-delete can reserve account names after teardown; change `nameSeed` if a name collides.
 - `estimatedDailyCostsUsd` (2.0) and `groups` (empty) are placeholders: tune the cost and add `GHCPUsers` if the platform should assign Copilot seats.
 - The bootcamp [challenges](../challenges/challenge-01.md) and [constitution](../.github/copilot-instructions.md) use `COSMOS_ENDPOINT`, `COSMOS_DATABASE` and `FOUNDRY_ENDPOINT` from `bootcamp_chatapp/connection.txt`, filled from the dashboard's `CosmosEndpoint`, `CosmosDatabase` and `FoundryEndpoint` values.

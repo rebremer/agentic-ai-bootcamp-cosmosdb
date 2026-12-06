@@ -12,16 +12,14 @@ All course content, including the constitution (`.github/copilot-instructions.md
 
 ## Prepare VS Code
 
+Optional: if you work in a GitHub Codespace, create it from this repository (**Code** > **Codespaces** > **Create codespace on main**). The `.devcontainer` folder then preinstalls Live Server, the Azure CLI and forwarding of port 5500, so you can skip step 2.
+
 Open the folder `bootcamp_chatapp` in VS Code. It contains `connection.txt`, `helloworld.html` and `products.sample.json`. Copilot builds the app in a `chatapp` subfolder of it.
 
 1. Fill in `connection.txt`: replace `<<hash during bootcamp>>` and `<<your number>>` with the values from your lab dashboard (`CosmosEndpoint`, `FoundryEndpoint`). Use the full endpoint URLs, and keep `FOUNDRY_ENDPOINT` without a trailing slash or `/openai` suffix.
 2. Install the extension "Live Server" (Ritwick Dey, `ritwickdey.LiveServer`) via the Extensions view, or run `code --install-extension ritwickdey.LiveServer`. Installing does not start the server.
-3. Right-click `helloworld.html` and choose **Open with Live Server** to check that it works.
-4. Ask Copilot to add the constitution:
+3. Right-click `helloworld.html` and choose **Open with Live Server** to check that it works. In a GitHub Codespace, the page opens on the forwarded port 5500 (`https://<codespace>-5500.app.github.dev`), which you can also find in the **Ports** tab.
 
-```text
-Verify that there is a .github folder with a copilot-instructions.md file in it. If not, create it and download the file from https://raw.githubusercontent.com/rebremer/agentic-ai-bootcamp-cosmosdb/HEAD/.github/copilot-instructions.md
-```
 
 ## Prompts
 
@@ -32,7 +30,7 @@ Verify that there is a .github folder with a copilot-instructions.md file in it.
 ```
 
 ```text
-02. Prompt for the user account and the TAP key. In the remaining of the hackathon, these accounts will be used to authenticate to Azure and the Foundry and Cosmos DB endpoints. Don't output other users in the chat.
+02. Prompt for the user account and the TAP key. In the remaining of the hackathon, these accounts will be used to authenticate to Azure and the Foundry and Cosmos DB endpoints. Don't output other users in the chat. In a GitHub Codespace, sign in with az login --use-device-code.
 ```
 
 ### Check connectivity (prompts 03-04)

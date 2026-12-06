@@ -16,7 +16,7 @@ Build **Cosmos Copilot**, a simple chat app that:
 
 - Use plain HTML, CSS, and JavaScript.
 - Do not add a backend, framework, package manager, or build step.
-- Run the app locally with VS Code Live Server. Do not start any other web server (Python, Node, etc.). If Live Server cannot be started from the chat, ask the user to open `index.html` with Live Server and give the URL.
+- Run the app locally, or in a GitHub Codespace, with VS Code Live Server (in a Codespace the page opens on the forwarded port 5500). Do not start any other web server (Python, Node, etc.). If Live Server cannot be started from the chat, ask the user to open `index.html` with Live Server and give the URL.
 - Build only what the current hackathon step requests.
 
 These constraints are intentional: the hackathon focuses on prompting, AI integration, Cosmos DB, and RAG rather than application scaffolding.

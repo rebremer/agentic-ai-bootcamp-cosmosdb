@@ -19,7 +19,7 @@ Build **Summit & Spoke**, an outdoor and bike store website with an AI gear expe
 
 ## Prerequisites
 
-- Visual Studio Code with GitHub Copilot (agent mode) and the Live Server extension (`ritwickdey.LiveServer`).
+- Visual Studio Code with GitHub Copilot (agent mode) and the Live Server extension (`ritwickdey.LiveServer`), or a GitHub Codespace of this repository (VS Code in the browser) with the same extension.
 - The hackathon account and Temporary Access Pass from the organizers.
 - The values from your lab dashboard (none are secrets), which you fill in `bootcamp_chatapp/connection.txt`:
 
@@ -47,6 +47,7 @@ Models are `gpt-4.1-mini` (`CHAT_DEPLOYMENT`) and `text-embedding-3-small` (`EMB
 
 ## Good to know
 
-- Everything runs locally in the browser; nothing is deployed to Azure.
+- Everything runs in the browser, locally or in a GitHub Codespace; nothing is deployed to Azure.
+- In a Codespace, Live Server runs in the container and VS Code forwards port 5500. Open the forwarded URL (`https://<codespace>-5500.app.github.dev`) from the **Ports** tab, and sign in with `az login --use-device-code`, because the browser sign-in cannot redirect back to a Codespace.
 - Access tokens are short-lived and kept in a git-ignored file (`chatapp/config.local.js`). Never commit credentials.
 - Direct browser access to Azure services is fine for this bootcamp, but it is not a production architecture.
