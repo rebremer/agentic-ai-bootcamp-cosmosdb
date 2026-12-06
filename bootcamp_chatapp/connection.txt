@@ -1,0 +1,5 @@
+COSMOS_ENDPOINT = "https://cosmosdb-<<hash during bootcamp>>-<<your number>>.documents.azure.com:443/"
+COSMOS_DATABASE = "cosmosbc"
+FOUNDRY_ENDPOINT = "https://foundry-<<hash during bootcamp>>-<<your number>>.services.ai.azure.com"
+CHAT_DEPLOYMENT = "gpt-4.1-mini"
+EMBEDDING_DEPLOYMENT = "text-embedding-3-small"

@@ -8,23 +8,17 @@ Build a simple chat GUI, first with a mock bot and then connected to the real LL
 
 ## Prompts
 
-Paste these prompts from [prompt.txt](../resources/prompt.txt) one at a time. Test the mock chat before connecting live services.
-
 ```text
-05. Create new folder chatapp where all files shall be deployed
+05. Create a simple chat GUI with a mock bot in folder chatapp. Tell me which file to open with Live Server and what the URL is.
 ```
 
 ```text
-06. Create a simple chat GUI with a mock bot in folder chatapp. Give me back URL that I can use in my browser.
-```
-
-Use Live Server only. If Copilot cannot start it, open `chatapp/index.html` with Live Server yourself and share the URL. Nothing is deployed to Azure.
-
-```text
-07. Connect the chat to the real LLM at <FOUNDRY_ENDPOINT from 00d> and keep the conversation history in Cosmos DB at <COSMOS_ENDPOINT from 00d>, database "<COSMOS_DATABASE from 00d>".
+06. Connect the chat to the real LLM (FOUNDRY_ENDPOINT and CHAT_DEPLOYMENT in connection.txt) and keep the conversation history in the chats container in Cosmos DB (COSMOS_ENDPOINT and COSMOS_DATABASE in connection.txt).
 ```
 
 ## Success criteria
+
+The constitution drives most of these checks even though the prompts do not repeat them.
 
 * Mock and live chat work in the browser, with clear mode and error messages.
 * Real answers and follow-ups work, and history is stored in `chats`.

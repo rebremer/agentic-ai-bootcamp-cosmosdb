@@ -64,7 +64,7 @@ Account names are `cosmosdb-<unique>-<number>` and `foundry-<unique>-<number>`. 
 - Cosmos CORS defaults to Live Server origins (`http://localhost:5500`, `http://127.0.0.1:5500`); extend `corsOrigins` in `main.bicep` if needed.
 - Foundry soft-delete can reserve account names after teardown; change `nameSeed` if a name collides.
 - `estimatedDailyCostsUsd` (2.0) and `groups` (empty) are placeholders: tune the cost and add `GHCPUsers` if the platform should assign Copilot seats.
-- The bootcamp [prompts](../resources/prompt.txt) and [constitution](../resources/copilot-instructions.md) use `COSMOS_ENDPOINT`, `COSMOS_DATABASE` and `FOUNDRY_ENDPOINT` from step 00d, filled from the dashboard's `CosmosEndpoint`, `CosmosDatabase` and `FoundryEndpoint` values.
+- The bootcamp [challenges](../challenges/challenge-01.md) and [constitution](../.github/copilot-instructions.md) use `COSMOS_ENDPOINT`, `COSMOS_DATABASE` and `FOUNDRY_ENDPOINT` from `bootcamp_chatapp/connection.txt`, filled from the dashboard's `CosmosEndpoint`, `CosmosDatabase` and `FoundryEndpoint` values.
 
 ## Local validation
 
