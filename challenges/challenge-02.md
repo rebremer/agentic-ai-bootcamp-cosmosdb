@@ -9,11 +9,11 @@ Build a simple chat GUI, first with a mock bot and then connected to the real LL
 ## Prompts
 
 ```text
-05. Create a simple chat GUI with a mock bot in folder chatapp. Tell me which file to open with Live Server and what the URL is.
+05. Create a simple chat GUI with a mock bot in folder bootcamp_chatapp. Tell me which file to open with Live Server and what the URL is.
 ```
 
 ```text
-06. Connect the chat to the real LLM (FOUNDRY_ENDPOINT and CHAT_DEPLOYMENT in connection.txt) and keep the conversation history in the chats container in Cosmos DB (COSMOS_ENDPOINT and COSMOS_DATABASE in connection.txt).
+06. Connect the chat to the real LLM (FOUNDRY_ENDPOINT and CHAT_DEPLOYMENT in connection.txt) and keep the conversation history in the chats container in Cosmos DB (COSMOS_ENDPOINT and COSMOS_DATABASE in connection.txt). Keep it simple according to copilot-instructions.md.
 ```
 
 ## Success criteria

@@ -3,5 +3,4 @@ config.local.js
 chatapp-example/
 multitenant/
 deploy/
-.github/
 scripts/

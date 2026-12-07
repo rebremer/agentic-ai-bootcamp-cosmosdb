@@ -10,7 +10,7 @@ Build **Cosmos Copilot**, a simple chat app that:
 - uses a Microsoft Foundry embeddings model and LLM model that is exposed via Foundry endpoints;
 - uses Azure Cosmos DB for chat history and product vector search;
 - supports follow-up questions with retrieval-augmented generation (RAG).
-- the solution shall be built locally in a new chatapp folder. Nothing is deployed to Azure, this constitution lives in ./.github/copilot-instructions.md
+- the solution shall be built locally in the bootcamp_chatapp folder. Nothing is deployed to Azure, this constitution lives in ./.github/copilot-instructions.md
 
 ## 2. Keep it simple
 

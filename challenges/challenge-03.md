@@ -13,7 +13,7 @@ Vectorize the product catalog into Cosmos DB and use it to answer questions with
 ```
 
 ```text
-08. Connect the chat GUI in chatapp/index.html to the vectorized products container in Cosmos DB, such that I can ask questions about the products and keep chat history working.
+08. Connect the chat GUI in bootcamp_chatapp/index.html to the vectorized products container in Cosmos DB, such that I can ask questions about the products and keep chat history working.
 ```
 
 ## Success criteria

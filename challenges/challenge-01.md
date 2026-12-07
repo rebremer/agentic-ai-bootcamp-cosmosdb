@@ -4,23 +4,25 @@
 
 ## Goal
 
-Set up VS Code with GitHub Copilot, agree on the guardrails in the constitution and verify that you can reach your own Cosmos DB account and Foundry model endpoint with your Entra identity.
+Set up VS Code with GitHub Copilot, agree on the guardrails in the constitution and verify that you can reach your own Cosmos DB account and Foundry model endpoint with your Entra identity. Full code can also be found in https://github.com/rebremer/agentic-ai-bootcamp-cosmosdb.
 
-## Visual Studio Code
+It is a recommended to run this hackathon in Visual Studio Code in Codespaces. Below you can find the instruction to configure you Visual Studio Code.
 
-Start from https://github.com/rebremer/agentic-ai-bootcamp-cosmosdb, in one of two ways:
+## Prepare Visual Studio Code
 
-* **GitHub Codespace: **Code** > **Codespaces** > **Create codespace on main**. Already have one? Press `Ctrl+Shift+P` and run **Codespaces: Rebuild Container**.
-* **VS Code on desktop (repo already cloned):** either press `Ctrl+Shift+P` and run **Dev Containers: Reopen in Container** (needs Docker and the Dev Containers extension), or install Live Server from the terminal (needs the Azure CLI):
+### 1. Install Live Server
 
-  ```text
-  code --install-extension ritwickdey.LiveServer
-  ```
+The chat app runs in your browser and needs a local web server. Install the Live Server extension (`ritwickdey.LiveServer`) from the terminal:
 
-Then:
+```text
+code --install-extension ritwickdey.LiveServer
+```
 
-1. Open folder `bootcamp_chatapp` and fill in `connection.txt`: replace `<<hash during bootcamp>>` and `<<your number>>` with the values from your lab dashboard.
-2. Right-click `helloworld.html` > **Open with Live Server** to check it works.
+Check that it works: open the folder `bootcamp_chatapp`, right-click `helloworld.html` and choose **Open with Live Server**. Installing the extension does not start the server.
+
+### 2. Fill in the connection settings
+
+In `bootcamp_chatapp\connection.txt`, replace `<<hash during bootcamp>>` and `<<your number>>` with the values from your lab dashboard.
 
 ## Prompts
 
@@ -31,7 +33,7 @@ Then:
 ```
 
 ```text
-02. Prompt for the user account and the TAP key. In the remaining of the hackathon, these accounts will be used to authenticate to Azure and the Foundry and Cosmos DB endpoints. Don't output other users in the chat. In a GitHub Codespace, sign in with az login --use-device-code.
+02. Prompt me to sign in to Azure with the hackathon account and the TAP key. For the rest of the hackathon, use only this account to authenticate to Azure and to the Foundry and Cosmos DB endpoints. Don't output other users in the chat. Never save the TAP key.
 ```
 
 ### Check connectivity (prompts 03-04)
@@ -45,6 +47,8 @@ Then:
 ```
 
 On 401/403, retry at most once, then stop and ask. Do not switch identities.
+
+In a Codespace, if `az login` doesn't complete, run `az login --use-device-code` instead.
 
 ## Success criteria
 

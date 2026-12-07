@@ -8,7 +8,7 @@ Build **Summit & Spoke**, an outdoor and bike store website with an AI gear expe
 |---|---|
 | [`.github/copilot-instructions.md`](.github/copilot-instructions.md) | The **constitution**: guardrails Copilot follows in every chat (plain HTML/CSS/JS, no backend, protect credentials, one step at a time). |
 | [`challenges/`](challenges/challenge-01.md) | The **prompts**: numbered steps you paste into Copilot chat one at a time. |
-| [`bootcamp_chatapp/`](bootcamp_chatapp) | Your starter folder: `connection.txt`, `helloworld.html` and `products.sample.json`. Copilot builds the app in a `chatapp` subfolder. |
+| [`bootcamp_chatapp/`](bootcamp_chatapp) | Your working folder: it starts with `connection.txt`, `helloworld.html` and `products.sample.json`, and Copilot builds the app in it. |
 
 ## What you build
 
@@ -43,11 +43,11 @@ Models are `gpt-4.1-mini` (`CHAT_DEPLOYMENT`) and `text-embedding-3-small` (`EMB
 
 1. Open the `bootcamp_chatapp` folder in VS Code and open Copilot chat.
 2. Paste the prompts one by one and check each result before the next.
-3. Open `chatapp/index.html` with Live Server (right-click, **Open with Live Server**). Live Server is not started by installing it, and the app should run through it rather than `file://`, because browsers block calls from `file://` pages to the Azure endpoints (CORS).
+3. Open `bootcamp_chatapp/index.html` with Live Server (right-click, **Open with Live Server**). Live Server is not started by installing it, and the app should run through it rather than `file://`, because browsers block calls from `file://` pages to the Azure endpoints (CORS).
 
 ## Good to know
 
 - Everything runs in the browser, locally or in a GitHub Codespace; nothing is deployed to Azure.
 - In a Codespace, Live Server runs in the container and VS Code forwards port 5500. Open the forwarded URL (`https://<codespace>-5500.app.github.dev`) from the **Ports** tab, and sign in with `az login --use-device-code`, because the browser sign-in cannot redirect back to a Codespace.
-- Access tokens are short-lived and kept in a git-ignored file (`chatapp/config.local.js`). Never commit credentials.
+- Access tokens are short-lived and kept in a git-ignored file (`bootcamp_chatapp/config.local.js`). Never commit credentials.
 - Direct browser access to Azure services is fine for this bootcamp, but it is not a production architecture.
