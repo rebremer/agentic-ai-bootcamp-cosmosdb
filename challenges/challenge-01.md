@@ -33,7 +33,7 @@ In `bootcamp_chatapp\connection.txt`, replace `<<hash during bootcamp>>` and `<<
 ```
 
 ```text
-02. Prompt me to sign in to Azure with the hackathon account and the TAP key. For the rest of the hackathon, use only this account to authenticate to Azure and to the Foundry and Cosmos DB endpoints. Don't output other users in the chat. Never save the TAP key.
+02. Prompt me to sign in to Azure with the hackathon account and the TAP key, using az login --use-device-code. For the rest of the hackathon, use only this account to authenticate to Azure and to the Foundry and Cosmos DB endpoints. Don't output other users in the chat. Never save the TAP key nor print the TAP key in the chat.
 ```
 
 ### Check connectivity (prompts 03-04)
@@ -47,8 +47,6 @@ In `bootcamp_chatapp\connection.txt`, replace `<<hash during bootcamp>>` and `<<
 ```
 
 On 401/403, retry at most once, then stop and ask. Do not switch identities.
-
-In a Codespace, if `az login` doesn't complete, run `az login --use-device-code` instead.
 
 ## Success criteria
 
