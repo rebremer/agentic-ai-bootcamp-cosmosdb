@@ -6,13 +6,13 @@
 
 Set up VS Code with GitHub Copilot, agree on the guardrails in the constitution and verify that you can reach your own Cosmos DB account and Foundry model endpoint with your Entra identity. Full code can also be found in https://github.com/rebremer/agentic-ai-bootcamp-cosmosdb.
 
-It is a recommended to run this hackathon in Visual Studio Code in Codespaces. Below you can find the instruction to configure you Visual Studio Code.
+We recommend running this hackathon in a GitHub Codespace (Visual Studio Code in your browser): on the repository page, select **Code** > **Codespaces** > **Create codespace on main**. The steps below prepare your Visual Studio Code.
 
 ## Prepare Visual Studio Code
 
 ### 1. Install Live Server
 
-The chat app runs in your browser and needs a local web server. Install the Live Server extension (`ritwickdey.LiveServer`) from the terminal:
+The chat app runs in your browser and needs a local web server. In a Codespace, Live Server is preinstalled, so you can skip the command below. Otherwise, install the Live Server extension (`ritwickdey.LiveServer`) from the terminal:
 
 ```text
 code --install-extension ritwickdey.LiveServer
